@@ -1,0 +1,9 @@
+R Projects
+
+Making Numbers Readable with scales (R Midterm)
+For my R midterm I presented the scales package. Its whole job is taking the numbers R prints, like 0.4224 or 2350000, and turning them into something a person can actually read, like 42.24% or $2,350,000. I walked through how to install and load it, then showed the most useful formatters: percent, dollar, and comma. The biggest idea I wanted people to take away is that the label_ functions build a reusable formatter, kind of like making a rubber stamp you can use over and over. I also pointed out a mistake that's easy to make, which is putting your number in the wrong set of parentheses and getting the function's code back instead of "$25,000."
+
+To show it working, I used four datasets that come with R so anyone in class could run them. I used HairEyeColor to turn hair color counts into clean percentages and state.x77 to format population, income, and graduation rate in one table. For the graphs, I put dollar signs on the price axis of a diamonds plot and commas on the weight axis of a mtcars plot. It's the same data and the same plot each time, and just changing the labels makes them a lot easier to read.
+
+FIFA 22 Trivia Challenge (R Final Project)
+For my R final project I built a trivia game in Shiny using real FIFA 22 player data. I'm a big soccer fan, and soccer worked better than Rocket League since almost everyone knows players like Messi and Ronaldo. None of the questions are typed in by hand. They're all written automatically from the data, so every game is different. I also used k-means clustering to sort players into playstyles like Speedy, Finisher, and Playmaker, and one of the questions asks you to guess a player's playstyle. The app has a 15-second timer on each question, three difficulty levels, a leaderboard that saves scores, and an interactive chart to explore the data. The best part was finally seeing the game work the way I pictured it.
